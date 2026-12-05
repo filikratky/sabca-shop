@@ -1,0 +1,9 @@
+project_id = "sabca-shop"
+
+# Webhook platební brány nemá uživatelský JWT, ověřuje se podpisem.
+[functions.stripe-webhook]
+verify_jwt = false
+[functions.create-checkout]
+verify_jwt = false
+[functions.get-download]
+verify_jwt = false   # JWT zákazníka ověřuje funkce sama (auth.getUser)
